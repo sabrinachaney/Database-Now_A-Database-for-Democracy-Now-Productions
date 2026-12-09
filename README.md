@@ -6,7 +6,7 @@ The purpose of the database is to document the behind-the-scenes operations of D
 
 The users of the database are primarily the archival staff at Democracy Now!. Participants that could contribute or retrieve data from the database include high-level stakeholders such as executive producers, and general employees, including interns and human resources staff. By contributing to and retrieving data from the database, the intent is to provide a comprehensive account of the "who, what, where, and when" that went into the creation of a given news segment. Below is a selection of user information needs and the types of data related to those needs:
 
-The employees should understand the workplace hierarchy, including the names and positions of supervisors. Relatedly, human resources staff should be able to retrieve data like the start and end dates of employees, their names, and their contact information.
+The employees should understand the workplace hierarchy, including the names and positions of supervisors.
 
 Each employee's relationship to a given episode should be mapped with the entity-relationship diagram, specifically including their role in the episode.
 
